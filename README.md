@@ -8,7 +8,7 @@ Build a minimal, accessible, and responsive personal homepage that showcases a s
 
 ## Screenshot
 
-Here's a screenshot of the site (replace with a GIF if you prefer):
+Here's a screenshot of the site:
 
 ![Homepage GIF](screenshots/index.gif)
 ![About screenshot](screenshots/about.png)

@@ -35,7 +35,7 @@ Particle.prototype.draw = function () {
 
 // simple update to move the particle
 Particle.prototype.update = function () {
-  //check bounds and change direction if hitting edge (use CSS pixels)
+  //check bounds and change direction if hitting edge
   const maxW = window.innerWidth;
   const maxH = window.innerHeight;
   if (this.x + this.size > maxW || this.x - this.size < 0) {
