@@ -26,7 +26,7 @@ Here's a screenshot of the site:
 1. Clone the repository:
 
 ```powershell
-git clone [https://github.com/<youruser>/<repo>.git](https://github.com/philchandy/philchandy.github.io.git)
+git clone https://github.com/philchandy/philchandy.github.io.git
 ```
 
 2. Install dev dependencies (optional — required only for linting and tooling):
