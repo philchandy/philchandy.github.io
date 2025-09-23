@@ -13,7 +13,7 @@ function ProjectsModule(listID = "#cardList") {
             </div>
             <div class="descriptionBox">
             <div>
-                <img src="https://drive.google.com/file/d/1uI23zFCP5NHGC3ARKixBZ-IrlnjS58FX/preview" alt="${card.title}" class="cardImage"/>
+                <img src="${card.image}" alt="${card.title}" class="cardImage"/>
             </div>
             <div class="cardDescription">
                 <ul>
