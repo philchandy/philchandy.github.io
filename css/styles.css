@@ -138,13 +138,13 @@ open sans for links*/
 .timeline-wrapper {
   position: relative;
   width: 100%;
-  margin-top: 10rem;
+  margin-top: 15rem;
   padding: 3rem 0;
   min-height: auto;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-bottom: 10rem;
+  margin-bottom: 15rem;
 }
 .timeline-wrapper .middle-line {
   position: absolute;
