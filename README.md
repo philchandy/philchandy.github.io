@@ -73,6 +73,10 @@ npx eslint . --ext .js --fix   # try to auto-fix fixable issues
 
 Phillip Chandy — https://philchandy.github.io/
 
+## Design Document
+
+https://docs.google.com/document/d/1fdVJ_yX7Vigrj6AMFB6En0ITZCcY9X8VyVFEFeFXU30/edit?usp=sharing
+
 ## Class reference
 
 This project was completed as part of CS5610 - https://johnguerra.co/classes/webDevelopment_online_fall_2025.
