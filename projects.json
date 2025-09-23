@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Clone Hero Sync",
+    "date": "2024",
+    "image": "../assets/imgs/cloneherosync.png",
+    "url":"https://github.com/philchandy/clonehero-spotify-finder",
+    "description": [
+      "Web Application for the popular game Clone Hero that checks your spotify playlists to see if you have songs that you can play on Clone Hero.",
+      "Implemented a web scraping solution with Puppeteer to check the availability of songs from a Spotify playlist in the Clone Hero database.",
+      "React, Expressjs, Nodejs, Puppeteer"
+    ]
+  },
+  {
+    "title": "StegSafe",
+    "date": "2023",
+    "image": "../assets/imgs/stegsafe.png",
+    "url": "https://github.com/philchandy/python-flask-steganography",
+    "description": [
+      "Steganography web Application that hides text in pictures using LSB algorithm",
+      "Allows users to upload images and text, providing real-time encoding and decoding of secret messages in images, with in-memory processing and base64 image encoding",
+      "Vue, Flask"
+    ]
+  },
+  {
+    "title": "Current Affairs Tracker",
+    "date": "2025",
+    "image": "../assets/imgs/currentaffairstracker.png",
+    "url": "https://current-affairs-tracker.vercel.app/",
+    "description": [
+      "Tracks the magnitude of current events by correlating its popularity and real-world statistics",
+      "Shows users how some events may have very detrimental effects in the real world but little media coverage.",
+      "React, Expressjs, Nodejs"
+    ]
+  },
+  {
+    "title": "2048 With Deep Q Learning",
+    "date": "2025",
+    "image": "../assets/imgs/2048.png",
+    "url": "https://github.com/philchandy/2048_DeepQLearning/tree/main",
+    "description": [
+      "Implementation of 2048 with an agent for expectimax, expectiminimax, and deep q learning",
+      "Trained a CNN and a DQN and compared results against an expectimax algorithm.",
+      "Python, pyTorch, Numpy"
+    ]
+  },
+  {
+    "title": "License Plate Detection",
+    "date": "2023",
+    "image": "../assets/imgs/plate.png",
+    "url": "https://github.com/philchandy/License-Plate-Detection",
+    "description": [
+      "The program reads a car image, converts it to grayscale, and detects the number plate area using edge detection and region properties.",
+      "Crops the plate region, cleans up noise, and separates individual characters.",
+      "Matlab"
+    ]
+  }
+]

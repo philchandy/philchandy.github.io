@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phillip Chandy's Portfolio</title>
+    <meta name="author" content="Phillip Chandy" />
+    <meta name="description" content="Phillip Chandy's Personal Portfolio." />
+    <link rel="icon" href="/assets/icons/favicon.ico" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sectionRow d-flex">
+        <div class="d-flex">
+          <nav class="d-flex flex-column align-items-start pt-2">
+            <a class="mb-2 links" href="/pages/about.html">about</a>
+            <a class="mb-2 links" href="/pages/projects.html">projects</a>
+            <a class="mb-2 links" href="/pages/contact.html">contact</a>
+          </nav>
+        </div>
+        <div class="verticalDivider"></div>
+        <div class="d-flex flex-column m-4">
+          <div class="mb-4">
+            <h1 class="sectionHeader">projects</h1>
+          </div>
+          <div class="sectionContent">
+            <div class="mb-4">
+              <p>
+                Here are some of the projects I worked on over the past few
+                years. As an undergraduate I was focused on web development and
+                visualization techniques. Nowadays I am focused more on
+                Artificial Intelligence related projects but I still make time
+                for web development.
+              </p>
+            </div>
+
+            <div id="cardList" class="d-flex cardList">
+              <!-- Projects dynamically inserted here -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer">
+        <p class="footerText">
+          © 2024
+          <a class="homeLink" href="../index.html">Phillip Chandy</a>...For
+          CS5610
+        </p>
+        <a
+          href="https://github.com/philchandy"
+          class="icon-link icon-link-hover footerIcon"
+          ><img src="../assets/icons/icons8-github-24.png" alt="GitHub"
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/phillipchandy/"
+          class="icon-link icon-link-hover footerIcon"
+          ><img src="../assets/icons/icons8-linkedin-24.png" alt="LinkedIn"
+        /></a>
+      </div>
+    </div>
+    <script type="module" src="../js/main.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
