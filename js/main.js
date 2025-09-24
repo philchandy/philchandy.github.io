@@ -1,6 +1,8 @@
 function ProjectsModule(listID = "#cardList") {
   const me = {};
 
+  // Console has error: main.js:32 Uncaught (in promise) TypeError: Cannot set properties of null (setting 'innerHTML')
+  // ProjectsModule() runs before the DOM is ready, so document.querySelector(listID) can be null
   const cardElement = document.querySelector(listID);
 
   function getListingCode(card) {
