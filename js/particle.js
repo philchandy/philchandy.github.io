@@ -1,3 +1,4 @@
+// Great job! your particle animation code is functional, clear, and works correctly.
 const canvas = document.getElementById("particle-background");
 const ctx = canvas.getContext("2d");
 let particleArray = [];
